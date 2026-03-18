@@ -1,0 +1,1 @@
+-- SQL to initialize the database schema
